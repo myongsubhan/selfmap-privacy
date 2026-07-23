@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>selfmap 개인정보처리방침</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #faf9f7;
+      color: #2c2c2c;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .logo { font-size: 22px; font-weight: 700; color: #B8895F; margin-bottom: 6px; }
+    .logo span { font-weight: 400; font-size: 14px; color: #999; margin-left: 8px; }
+    h1 { font-size: 24px; font-weight: 700; margin: 32px 0 6px; }
+    .updated { font-size: 13px; color: #999; margin-bottom: 40px; }
+    h2 { font-size: 16px; font-weight: 700; margin: 32px 0 10px; color: #444; }
+    p, li { font-size: 14.5px; color: #555; margin-bottom: 8px; }
+    ul { padding-left: 20px; }
+    a { color: #B8895F; }
+    .section { background: #fff; border-radius: 14px; padding: 20px 24px; margin-bottom: 16px; border: 1px solid #eee; }
+    .lang-toggle { display: flex; gap: 8px; margin-bottom: 32px; }
+    .lang-btn {
+      padding: 6px 16px; border-radius: 20px; border: 1px solid #ddd;
+      background: #fff; font-size: 13px; cursor: pointer; color: #555;
+    }
+    .lang-btn.active { background: #B8895F; color: #fff; border-color: #B8895F; }
+    .en { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">selfmap <span>나를 발견하는 기록</span></div>
+    <h1>개인정보처리방침</h1>
+    <p class="updated">최종 수정일: 2026년 7월 22일</p>
+
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('ko')">한국어</button>
+      <button class="lang-btn" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- 한국어 -->
+    <div class="ko">
+      <div class="section">
+        <h2>1. 수집하는 정보</h2>
+        <ul>
+          <li><strong>가입 시 (선택)</strong>: 이메일 주소</li>
+          <li><strong>서비스 이용 시</strong>: 사용자가 직접 입력한 자기탐구 기록 (카테고리 항목, 일기 등)</li>
+          <li><strong>자동 수집</strong>: 기기 정보(OS 버전, 앱 버전), 익명 이용 통계</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>2. 정보의 이용 목적</h2>
+        <ul>
+          <li>서비스 제공 및 개선</li>
+          <li>AI 분석 기능 제공 (Google Gemini 이용, 분석 후 저장되지 않음)</li>
+          <li>익명 통계 분석을 통한 서비스 품질 향상</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>3. 정보의 보관</h2>
+        <ul>
+          <li><strong>게스트 모드</strong>: 기기 내에만 저장, 앱 삭제 시 완전 삭제</li>
+          <li><strong>로그인 모드</strong>: Supabase(미국 소재 서버)에 암호화 저장</li>
+          <li>계정 삭제 시 모든 데이터 즉시 파기</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>4. 제3자 제공</h2>
+        <p>사용자 데이터를 판매하거나 광고 목적으로 제3자에게 제공하지 않습니다.</p>
+        <p style="margin-top:12px">사용하는 외부 서비스:</p>
+        <ul>
+          <li><strong>Supabase</strong>: 데이터 저장 (미국) — <a href="https://supabase.com/privacy">개인정보처리방침</a></li>
+          <li><strong>Google Gemini</strong>: AI 분석 — <a href="https://policies.google.com/privacy">개인정보처리방침</a></li>
+          <li><strong>PostHog</strong>: 익명 이용 통계 — <a href="https://posthog.com/privacy">개인정보처리방침</a></li>
+          <li><strong>Google AdMob</strong>: 광고 제공 — <a href="https://policies.google.com/privacy">개인정보처리방침</a></li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>5. 사용자의 권리</h2>
+        <ul>
+          <li>앱 내 설정에서 언제든지 계정 삭제 가능</li>
+          <li>데이터 열람·수정·삭제 요청: <a href="mailto:hms0249@naver.com">hms0249@naver.com</a></li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>6. 아동 개인정보</h2>
+        <p>본 서비스는 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+      </div>
+
+      <div class="section">
+        <h2>7. 문의</h2>
+        <p>이메일: <a href="mailto:hms0249@naver.com">hms0249@naver.com</a></p>
+      </div>
+    </div>
+
+    <!-- English -->
+    <div class="en">
+      <div class="section">
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account (optional)</strong>: Email address</li>
+          <li><strong>In-app</strong>: Self-exploration entries you create</li>
+          <li><strong>Automatic</strong>: Device info, anonymous usage statistics</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>2. How We Use It</h2>
+        <ul>
+          <li>To provide and improve the service</li>
+          <li>To generate AI analysis (Google Gemini — not stored after analysis)</li>
+          <li>To understand app usage (anonymized)</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>3. Data Storage</h2>
+        <ul>
+          <li><strong>Guest mode</strong>: Stored on device only, deleted when app is uninstalled</li>
+          <li><strong>Logged-in mode</strong>: Encrypted storage via Supabase (US servers)</li>
+          <li>All data deleted immediately upon account deletion</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>4. Third-Party Services</h2>
+        <p>We do not sell your data.</p>
+        <ul style="margin-top:12px">
+          <li><strong>Supabase</strong>: Data storage — <a href="https://supabase.com/privacy">Privacy Policy</a></li>
+          <li><strong>Google Gemini</strong>: AI analysis — <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
+          <li><strong>PostHog</strong>: Anonymous analytics — <a href="https://posthog.com/privacy">Privacy Policy</a></li>
+          <li><strong>Google AdMob</strong>: Advertising — <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>5. Your Rights</h2>
+        <ul>
+          <li>Delete your account anytime from Settings</li>
+          <li>Data requests: <a href="mailto:hms0249@naver.com">hms0249@naver.com</a></li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>6. Children</h2>
+        <p>This service is not directed at children under 13.</p>
+      </div>
+
+      <div class="section">
+        <h2>7. Contact</h2>
+        <p>Email: <a href="mailto:hms0249@naver.com">hms0249@naver.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelector('.ko').style.display = lang === 'ko' ? 'block' : 'none';
+      document.querySelector('.en').style.display = lang === 'en' ? 'block' : 'none';
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
